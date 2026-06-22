@@ -4,7 +4,7 @@ import requests
 from dotenv import load_dotenv
 import os
 
-# Carrega variáveis do arquivo .env
+# loads .env variables
 load_dotenv()
 
 # ==========================
